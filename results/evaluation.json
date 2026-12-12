@@ -1,0 +1,17 @@
+{
+  "accuracy": 1.0,
+  "per_class_recall": {
+    "healthy": 1.0,
+    "thermal_drift": 1.0,
+    "pressure_spike": 1.0,
+    "bearing_wear": 1.0,
+    "stuck_sensor": 1.0
+  },
+  "confusion": {
+    "healthy->healthy": 40,
+    "thermal_drift->thermal_drift": 40,
+    "pressure_spike->pressure_spike": 40,
+    "bearing_wear->bearing_wear": 40,
+    "stuck_sensor->stuck_sensor": 40
+  }
+}
